@@ -51,7 +51,7 @@ parâmetros** — sem modelos comerciais e sem nuvem no fluxo de desenvolvimento
 
 ## Autoria: modelo local de pesos abertos
 
-Todo o código (`base.asm`, ~2.400 linhas) foi escrito por **um agente de
+Todo o código (`jogo.asm`, ~2.400 linhas) foi escrito por **um agente de
 código (OpenCode) operando com um modelo local de pesos abertos — Qwen
 35B-A3B, quantizado IQ3_XXS, servido pelo Ollama na máquina do autor**.
 Nenhum modelo comercial ou de nuvem foi usado para escrever o jogo.
@@ -77,17 +77,17 @@ etapas pequenas.
 Pré-requisito: [sjasmplus](https://github.com/z00m128/sjasmplus) (assembler
 Z80, licença BSD — binário de terceiros, não incluído neste repositório).
 
-        sjasmplus.exe base.asm        ; gera base.tap (0 erros / 0 avisos)
+        sjasmplus.exe jogo.asm        ; gera jogo.tap (0 erros / 0 avisos)
 
-Execute `base.tap` em qualquer emulador de ZX Spectrum 48K/TK95 (ex.: Speccy
+Execute `jogo.tap` em qualquer emulador de ZX Spectrum 48K/TK95 (ex.: Speccy
 5.9) ou carregue em hardware real via fita.
 
 ## Estrutura do repositório
 
 | Arquivo    | Descrição                                               |
 | ---------- | ------------------------------------------------------- |
-| `base.asm` | fonte completo do jogo (assembly Z80 para sjasmplus)    |
-| `base.tap` | binário pronto para executar                            |
+| `jogo.asm` | fonte completo do jogo (assembly Z80 para sjasmplus)    |
+| `jogo.tap` | binário pronto para executar                            |
 | `zx48.inc` | constantes/macros do ZX Spectrum 48K (incl. `MAKE_TAP`) |
 | `LICENSE`  | AGPL-3.0                                                |
 

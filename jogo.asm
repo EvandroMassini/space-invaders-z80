@@ -1,6 +1,6 @@
 ;==============================================================================
-; base.asm - Etapa 1: codigo base (fundo escuro) + definicoes das naves/escudo
-; Montagem (pasta Teste): sjasmplus.exe --nologo -I..\IA\DOC\Z80\inc base.asm
+; jogo.asm - Etapa 1: codigo base (fundo escuro) + definicoes das naves/escudo
+; Montagem (pasta Teste): sjasmplus.exe --nologo -I..\IA\DOC\Z80\inc jogo.asm
 ; Alcance desta fase: APENAS os dados dos desenhos (nave do jogador e escudo).
 ; Movimentacao, tiros e demais sprites ficam para as proximas fases.
 ; Sprites validados: ASCII = fonte da verdade (sprite_check.py, 0 divergencias).
@@ -2184,4 +2184,4 @@ som_morte:                       ; explosao da nave: ruido grave (R6=45, 8 frame
 
 code_end:
 
-        MAKE_TAP "base.tap", "BASE", start, start, code_end
+        MAKE_TAP "jogo.tap", "JOGO", start, start, code_end
